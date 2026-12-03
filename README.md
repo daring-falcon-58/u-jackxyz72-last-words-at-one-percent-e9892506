@@ -6,19 +6,19 @@
 
 ## Methodology (read first)
 
-The entry is one fixed line, **60 of the 200 allowed characters** — the last words of a phone battery at 1% before the screen goes black. `main.ts` prints the line and writes it to `/output/entry.txt`. No network, no input, no randomness, no model call; stdlib only.
+The entry is one fixed line, **71 of the 200 allowed characters** — the last words of a phone battery at 1% before the screen goes black. `main.ts` prints the line and writes it to `/output/entry.txt`. No network, no input, no randomness, no model call; stdlib only.
 
-> I kept your alarm alive all night. This is how you repay me.
+> I watched you charge your watch, your earbuds, your tablet. Never me.
 
-**How the line was chosen — manual scoring, no invented judge numbers.** 36 candidates were written and scored 0–5 on each of the published judge brief's five criteria, in its order (full table in the workdir `CANDIDATES.md`). The winner scored 23/25; seven candidates tied at 23 and the tie-break (tightest line, twist in the final word) picked this one at 60 chars.
+**How the line was chosen — manual scoring, no invented judge numbers.** 36 candidates were written and scored 0–5 on each of the published judge brief's five criteria, in its order (full table in the workdir `CANDIDATES.md`). The winner scored 23/25; seven candidates tied at 23 and the tie-break (tightest line, twist in the final word, then freshest family in the live field) picked this one.
 
-1. **Last words of a battery at 1%:** the battery speaks to its owner as the screen is about to go black, reporting its final service.
-2. **First-read laugh:** a betrayal joke — the loyal servant kept the alarm alive all night and is repaid with death. "This is how you repay me" is the punch.
-3. **Painfully true, specific:** keeping the alarm alive overnight is a real battery job; everyone has woken to a phone that died right after the alarm.
+1. **Last words of a battery at 1%:** the battery speaks to its owner as the screen is about to go black, reporting what it saw.
+2. **First-read laugh:** jealous-battery petty — it watched the owner charge everything else first. "Never me." is the punch.
+3. **Painfully true, specific:** charging the watch, the earbuds, the tablet before the phone is a real, everyday sin.
 4. **One plain line:** no caption, label, or stage direction.
-5. **Fresh:** no "goodbye cruel world", no ignored-warning, no charger-right-there. The pick was checked against the competition's live entries: the top pick's family ("charger three feet away") was already held by other entrants and was discarded, as were two near-twins; the chosen line has no exact, near, or family collision in the live entries checked.
+5. **Fresh:** no "goodbye cruel world", no ignored-warning, no charger-right-there, no "not dying, I'm X" template. The pick was checked against all 2,103 live entries: the first pick (#6, charger-three-feet) and the revised pick (#19, kept-your-alarm-alive) were both discarded because live entries already hold those lines; this line has no exact, near, or family collision in the full live set.
 
-Runner-up (66 chars): "I gave you three warnings and a red bar. You gave me a podcast." — lost the tie-break: looser than the winner.
+Runner-up (68 chars): "I am not dying. I am being murdered by your brightness settings." — lost the tie-break: its "not dying, I'm X" template is held 10× live and its "murder" punch twice, so it is less fresh in the field.
 
 ## Run it
 
