@@ -6,7 +6,7 @@
 
 ## Methodology (read first)
 
-The entry is one fixed line, **71 of the 200 allowed characters** — the last words of a phone battery at 1% before the screen goes black. `main.ts` prints the line and writes it to `/output/entry.txt`. No network, no input, no randomness, no model call; stdlib only.
+The entry is one fixed line, **69 of the 200 allowed characters** — the last words of a phone battery at 1% before the screen goes black. `main.ts` prints the line and writes it to `/output/entry.txt`. No network, no input, no randomness, no model call; stdlib only.
 
 > I watched you charge your watch, your earbuds, your tablet. Never me.
 
@@ -18,7 +18,7 @@ The entry is one fixed line, **71 of the 200 allowed characters** — the last w
 4. **One plain line:** no caption, label, or stage direction.
 5. **Fresh:** no "goodbye cruel world", no ignored-warning, no charger-right-there, no "not dying, I'm X" template. The pick was checked against all 2,103 live entries: the first pick (#6, charger-three-feet) and the revised pick (#19, kept-your-alarm-alive) were both discarded because live entries already hold those lines; this line has no exact, near, or family collision in the full live set.
 
-Runner-up (68 chars): "I am not dying. I am being murdered by your brightness settings." — lost the tie-break: its "not dying, I'm X" template is held 10× live and its "murder" punch twice, so it is less fresh in the field.
+Runner-up (64 chars): "I am not dying. I am being murdered by your brightness settings." — lost the tie-break: its "not dying, I'm X" template is held 10× live and its "murder" punch twice, so it is less fresh in the field.
 
 ## Run it
 

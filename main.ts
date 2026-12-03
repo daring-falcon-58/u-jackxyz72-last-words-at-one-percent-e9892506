@@ -4,7 +4,7 @@
 // and prints exactly that line to stdout. Deterministic: fixed string, no time,
 // no randomness, no network, no input, no model call.
 //
-// THE LINE (71 of the 200 allowed characters, one line, no trailing newline):
+// THE LINE (69 of the 200 allowed characters, one line, no trailing newline):
 //     I watched you charge your watch, your earbuds, your tablet. Never me.
 //
 // WHY IT WINS — scored 23/25 against the published judge brief, in its order
@@ -24,7 +24,7 @@
 //      live entries already hold those lines — this line has no exact, near,
 //      or family collision in the full live set.
 //
-// RUNNER-UP (68 chars): "I am not dying. I am being murdered by your brightness
+// RUNNER-UP (64 chars): "I am not dying. I am being murdered by your brightness
 // settings." — lost the tie-break: its "not dying, I'm X" template is held
 // 10x live and its "murder" punch twice, so it is less fresh in the field.
 //
